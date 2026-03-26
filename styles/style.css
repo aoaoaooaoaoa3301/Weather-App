@@ -1,0 +1,38 @@
+@font-face {
+    font-family: 'IosevkaCharon';
+    src: url(../fonts/IosevkaCharon-Medium.ttf);
+}
+
+*{
+    border: 0;
+    margin:0;
+
+    font-family: 'IosevkaCharon';
+}
+
+.header{
+    display: flex;
+    margin: 3rem;
+    font-size: 60px;
+}
+
+
+
+
+.content{
+    display: flex;
+    margin: 0rem 5rem 0rem 5rem;
+    height: 100ch;
+}
+
+
+
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+    
+}
